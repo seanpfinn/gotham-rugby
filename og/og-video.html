@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Gotham Knights OG video</title>
+<style>
+html,body{margin:0;background:#0D1D41}
+#st{position:relative;width:1200px;height:630px;overflow:hidden;background:#0D1D41;font-family:"Hanken Grotesk",sans-serif}
+#ph{position:absolute;inset:-40px;background:url(hero.jpg) 60% 38%/cover;will-change:transform}
+#shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,29,65,.94) 0%,rgba(13,29,65,.66) 40%,rgba(13,29,65,.08) 72%),linear-gradient(0deg,rgba(13,29,65,.9) 0%,rgba(13,29,65,0) 40%)}
+#gate{position:absolute;left:0;right:0;top:64px;height:566px;display:flex;flex-direction:column;will-change:transform;filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+#gate .g{flex:1;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2272%22 height=%2288%22 viewBox=%220 0 72 88%22%3E%3Cdefs%3E %3ClinearGradient id=%22v%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%220%22%3E%3Cstop offset=%220%22 stop-color=%22%237d5f10%22/%3E%3Cstop offset=%22.32%22 stop-color=%22%23FEC526%22/%3E%3Cstop offset=%22.55%22 stop-color=%22%23ffe49a%22/%3E%3Cstop offset=%221%22 stop-color=%22%238f6c12%22/%3E%3C/linearGradient%3E%3ClinearGradient id=%22h%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%237d5f10%22/%3E%3Cstop offset=%22.32%22 stop-color=%22%23FEC526%22/%3E%3Cstop offset=%22.55%22 stop-color=%22%23ffe49a%22/%3E%3Cstop offset=%221%22 stop-color=%22%238f6c12%22/%3E%3C/linearGradient%3E%3C/defs%3E %3Crect x=%220%22 y=%2239%22 width=%2272%22 height=%2210%22 fill=%22url(%23h)%22/%3E %3Crect x=%2229%22 y=%220%22 width=%2214%22 height=%2288%22 fill=%22url(%23v)%22/%3E %3Crect x=%2229%22 y=%2238%22 width=%2214%22 height=%2212%22 fill=%22%23000%22 opacity=%22.18%22/%3E %3Ccircle cx=%2236%22 cy=%2244%22 r=%223.4%22 fill=%22%235c4508%22/%3E%3Ccircle cx=%2235%22 cy=%2243%22 r=%221.2%22 fill=%22%23ffe9a8%22/%3E%3C/svg%3E") center bottom/72px 88px repeat,linear-gradient(rgba(13,29,65,.74),rgba(13,29,65,.6))}
+#gate .s{height:44px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2272%22 height=%2244%22 viewBox=%220 0 72 44%22%3E%3Cdefs%3E %3ClinearGradient id=%22v%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%220%22%3E%3Cstop offset=%220%22 stop-color=%22%237d5f10%22/%3E%3Cstop offset=%22.32%22 stop-color=%22%23FEC526%22/%3E%3Cstop offset=%22.55%22 stop-color=%22%23ffe49a%22/%3E%3Cstop offset=%221%22 stop-color=%22%238f6c12%22/%3E%3C/linearGradient%3E%3C/defs%3E %3Crect x=%2229%22 y=%220%22 width=%2214%22 height=%2212%22 fill=%22url(%23v)%22/%3E %3Cpath d=%22M27 11 H45 L36 43 Z%22 fill=%22url(%23v)%22/%3E%3Cpath d=%22M36 11 L36 43%22 stroke=%22%235c4508%22 stroke-width=%221%22 opacity=%22.5%22/%3E%3C/svg%3E") center top/72px 44px repeat-x}
+#hdr{position:absolute;left:0;right:0;top:0;height:64px;background:#0D1D41;border-bottom:1px solid rgba(254,197,38,.3);display:flex;align-items:center;padding:0 56px;will-change:transform}
+#hdr img{height:42px}
+#copy{position:absolute;left:56px;top:160px;width:720px}
+.eb{font:700 14px/1 "Hanken Grotesk";letter-spacing:.12em;text-transform:uppercase;color:#FEC526;display:flex;gap:10px;align-items:center}
+.eb::before{content:"";width:22px;height:3px;background:#FEC526;border-radius:2px}
+.mask{overflow:hidden;padding:.2em .14em .12em;margin:-.2em -.14em -.12em}
+.mask > div{will-change:transform}
+.h{font:900 104px/1 Montserrat;letter-spacing:-.03em;text-transform:uppercase;color:#FBF7EE}
+.it{font:italic 600 34px/1.2 Literata;color:#FEC526}
+#tick{position:absolute;left:0;right:0;bottom:0;height:52px;background:#FEC526;color:#11151F;display:flex;align-items:center;overflow:hidden;will-change:transform}
+#tick .row{display:flex;white-space:nowrap;font:800 18px/1 "Hanken Grotesk";letter-spacing:.06em;text-transform:uppercase;will-change:transform}
+#tick .row span{padding:0 22px;display:inline-flex;align-items:center;gap:22px}
+#tick .row span::after{content:"";width:8px;height:8px;background:#0D1D41;transform:rotate(45deg)}
+#tb{position:absolute;right:56px;bottom:76px;display:flex;align-items:center;gap:4px;padding:6px;background:#0D1D41;border:1px solid rgba(254,197,38,.4);border-radius:20px;box-shadow:0 14px 34px rgba(0,0,0,.45);will-change:transform}
+#tb .lg{width:44px;height:48px;display:grid;place-items:center}#tb .lg img{height:36px}
+#tb .i{width:76px;height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:rgba(251,247,238,.85);font:600 12px/1 "Hanken Grotesk";border-radius:14px}
+#tb .i svg{width:20px;height:20px}
+#tb .i.on{background:rgba(255,255,255,.1);color:#fff}
+#tb .cta{height:48px;padding:0 18px;border-radius:14px;background:#FEC526;color:#11151F;font:800 15px/48px "Hanken Grotesk"}
+#crest{display:none;position:absolute;right:120px;top:150px;width:260px;will-change:transform,opacity}
+</style></head><body>
+<div id="st">
+  <div id="ph"></div><div id="shade"></div>
+  <div id="gate"><div class="g"></div><div class="s"></div></div>
+  <img id="crest" src="../shield.png" alt="">
+  <div id="copy">
+    <div class="eb" id="eb">NYC's gay &amp; inclusive rugby club · Est. 2001</div>
+    <div class="mask" style="margin-top:18px"><div class="h" id="l1">We are</div></div>
+    <div class="mask"><div class="h" id="l2">Knights.</div></div>
+    <div class="mask" style="margin-top:10px"><div class="it" id="l3">All bodies, all levels, zero gatekeeping.</div></div>
+  </div>
+  <div id="hdr"><img src="../logo.png" alt=""></div>
+  <div id="tick"><div class="row" id="row"></div></div>
+  <div id="tb">
+    <div class="lg"><img src="../shield.png" alt=""></div>
+    <div class="i on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Schedule</div>
+    <div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="12" rx="9" ry="5.5" transform="rotate(-35 12 12)"/><path d="M9 15l6-6M10.5 10.5l3 3"/></svg>Positions</div>
+    <div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg>Story</div>
+    <div class="cta">Try it free</div>
+  </div>
+</div>
+<script>
+const items=["Est. 2001 in Mark Bingham's memory","2010 Bingham Cup champions","2026 Bingham Shield","Free intro · Thu, Dec 10 · Chinatown","All bodies, all levels","@gothamrugby"];
+const row=document.getElementById('row');
+row.innerHTML=(items.map(s=>`<span>${s}</span>`).join('')).repeat(4);
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const io=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const spring=x=>{x=clamp(x);return 1-Math.exp(-6.5*x)*Math.cos(9*x)};
+const fade=(t,a,d=.25)=>clamp((t-a)/d);
+function gateY(t){ // ratchet lift: 0.3s → 2.4s
+  const H=566-44, s=t-0.35;
+  if(s<=0) return 0;
+  if(s<.32) return -H*.07*io(s/.32);
+  if(s<.46) return -H*.07+H*.006*io((s-.32)/.14);
+  if(s<.78) return -H*.064-(H*.13)*io((s-.46)/.32);
+  if(s<.9) return -H*.194+H*.006*io((s-.78)/.12);
+  return -H*.188-(H*.812)*spring((s-.9)/1.3);
+}
+function render(t){
+  $('ph').style.transform=`translate3d(0,0,0) scale(${1.02+0.05*clamp(t/8)})`;
+  $('gate').style.transform=`translate3d(0,${gateY(t).toFixed(2)}px,0)`;
+  const hy=-64*(1-ease((t-0.05)/.5)); $('hdr').style.transform=`translate3d(0,${hy.toFixed(2)}px,0)`;
+  $('eb').style.opacity=fade(t,1.5,.3); $('eb').style.transform=`translate3d(0,${(16*(1-ease((t-1.5)/.5))).toFixed(2)}px,0)`;
+  [['l1',1.65],['l2',1.8],['l3',2.0]].forEach(([id,a])=>{$(id).style.transform=`translate3d(0,${(110*(1-ease((t-a)/.8))).toFixed(2)}%,0)`});
+  const c=clamp((t-2.6)/1.0); $('crest').style.opacity=fade(t,2.6,.3); $('crest').style.transform=`translate3d(0,${(40*(1-spring(c))).toFixed(2)}px,0) scale(${(0.86+0.14*spring(c)).toFixed(4)})`;
+  const ty=52*(1-ease((t-3.2)/.6)); $('tick').style.transform=`translate3d(0,${ty.toFixed(2)}px,0)`;
+  const f=Math.max(0,Math.round((t-3.2)*60)); $('row').style.transform=`translate3d(${-f}px,0,0)`;
+  const b=clamp((t-5.4)/1.0); $('tb').style.transform=`translate3d(0,${(160*(1-spring(b))).toFixed(2)}px,0)`; $('tb').style.opacity=fade(t,5.4,.25);
+}
+window.render=render; render(0);
+</script></body></html>
